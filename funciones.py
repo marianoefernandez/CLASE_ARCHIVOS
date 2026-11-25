@@ -39,6 +39,20 @@ def normalizar_lista_entera(lista:list) -> bool:
     else:
         return False
 
+def crear_diccionario_alumno(linea:str):
+    lista_datos = separar_cadena(linea,",")
+    diccionario_alumno = {}
+    diccionario_alumno["nombre"] = lista_datos[0]
+    diccionario_alumno["apellido"] = lista_datos[1]
+    diccionario_alumno["dni"] = int(lista_datos[2])
+    diccionario_alumno["edad"] = int(lista_datos[3])
+    diccionario_alumno["domicilio"] = lista_datos[4]
+    diccionario_alumno["nota_final"] = float(lista_datos[5])
+
+    return diccionario_alumno
+
+
+
 def reemplazar_caracteres(cadena_original:str,caracter_viejo:str,caracter_nuevo:str) -> str:
     cadena_nueva = ""
     
@@ -83,3 +97,5 @@ def unir_cadena(lista:list,separador:str) -> str:
 
 # nombres = ["Ana","Mariano","Jose"]
 # print(unir_cadena(nombres,"-"))
+
+crear_diccionario_alumno("Lucas,González,42387615,21,Av. Mitre 1250 Avellaneda,8.25")
