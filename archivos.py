@@ -38,6 +38,8 @@ def leer_csv_matriz(nombre_archivo:str) -> list:
                 fila = separar_cadena(linea,",")
                 normalizar_lista_entera(fila)
                 matriz.append(fila)
+                if linea == "":
+                    print("HOLA")
         del archivo
         return matriz
     else:
